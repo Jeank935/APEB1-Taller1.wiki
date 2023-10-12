@@ -8,5 +8,6 @@ Descargamos el JDK del [Repositorio Oracle](https://www.oracle.com/java/technolo
 
 2.Instalar el JDK
 
+![](https://github.com/Jeank935/APEB1-Taller1/blob/main/descarga.png)
 
   
