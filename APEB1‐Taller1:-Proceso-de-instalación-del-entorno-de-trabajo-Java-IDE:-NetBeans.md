@@ -1,6 +1,6 @@
-Datos académicos
-Asignatura: Introducción a la Programación
-Estudiante: Jean Carlos Cuenca Alvarado
+# Datos académicos
+### Asignatura: Introducción a la Programación
+### Estudiante: Jean Carlos Cuenca Alvarado
 
 1.INSTALACION DEL LENGUAJE DE ALTO NIVEL: JAVA
 
